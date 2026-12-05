@@ -13,3 +13,4 @@ body{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;l
 @media(max-width:600px){.contributions summary{grid-template-columns:1fr auto}.education .row-description{grid-column:1;grid-row:2}.education .row-meta{grid-column:2;grid-row:1}}
 @media(max-width:600px){.experience .row{grid-template-columns:1fr auto}}
 .experience .brand img{filter:none;background:#fff;border-radius:3px;padding:2px}
+.intro h1{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.025em;font-weight:600}

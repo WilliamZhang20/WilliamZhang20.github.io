@@ -12,7 +12,7 @@ const { chromium } = require('@playwright/test');
     await page.reload({ waitUntil: 'networkidle' });
     if (await page.locator('html').getAttribute('data-theme') !== changedTheme) throw Error('Theme preference did not persist');
     await page.locator('.theme-toggle').click();
-    if (!(await page.getByText('I like hardware and machine learning').isVisible())) throw Error('Missing introduction');
+    if (!(await page.getByRole('heading', { name: "Hi, I'm William." }).isVisible())) throw Error('Missing introduction');
     const entry = page.locator('details').filter({ hasText: 'NVIDIA / tilus' });
     if (await entry.locator('.details-content').isVisible()) throw Error('Details initially open');
     await entry.locator('summary').click();
