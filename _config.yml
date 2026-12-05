@@ -19,17 +19,8 @@ exclude:
   - node_modules
   - output
   - vendor
-  - assets/jupyter
-  - assets/json/resume.json
-  - _pages/books.md
-  - _pages/cv.md
-  - _pages/dropdown.md
-  - _pages/news.md
-  - _pages/plugins.md
-  - _pages/profiles.md
-  - _pages/publications.md
-  - _pages/repositories.md
-  - _pages/teaching.md
+  - assets/json
+  - assets/rendercv
   - AGENTS.md
   - CLAUDE.md
   - Gemfile
