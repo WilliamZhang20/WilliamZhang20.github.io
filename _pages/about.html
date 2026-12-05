@@ -22,10 +22,10 @@ permalink: /
       <h1>Hi, I'm William<span class="accent">.</span></h1>
       <p class="bio">I'm a computer engineering student at the <a href="https://uwaterloo.ca/">University of Waterloo</a>, interested in making machine learning run efficiently on hardware. I work on kernels, models, and compilers. I also explore chip design and architecture, as well as mathematical optimization.</p>
       <nav class="links" aria-label="Contact and profiles">
-        <a href="mailto:willrz2306@gmail.com">Email <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/WilliamZhang20">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/williamzhang20/">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="#writing">Writing <span aria-hidden="true">↓</span></a>
+        <a href="mailto:willrz2306@gmail.com">[Email ↗]</a>
+        <a href="https://github.com/WilliamZhang20">[GitHub ↗]</a>
+        <a href="https://www.linkedin.com/in/williamzhang20/">[LinkedIn ↗]</a>
+        <a href="#writing">[Writing ↓]</a>
       </nav>
     </header>
 
@@ -48,17 +48,6 @@ permalink: /
       </div>
     </section>
 
-    <section class="section" id="contributions" aria-labelledby="contributions-title">
-      <div class="section-heading"><span>02 / COLLABORATION</span><h2 id="contributions-title">Open source</h2><p>Contributions to projects I care about. Select a row to see the details.</p></div>
-      <div class="rows contributions">
-        <details><summary><span class="contribution-label"><span class="row-name">NVIDIA / tilus</span> <span class="row-description">— GPU kernels &amp; compilation</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Tilus is an NVIDIA GPU domain-specific language providing explicit low-level control and hardware abstraction.</p><ul><li><a href="https://github.com/NVIDIA/tilus/pull/159">Hopper matmul examples</a>: wrote a progression of Hopper GEMM kernels reaching ~108% of cuBLAS throughput on an H100 (FP16, 8192³).</li><li><a href="https://github.com/NVIDIA/tilus/pull/163">Faster compilation</a>: cut autotuning re-run latency via dependency-aware specialization keys and compiler fingerprinting, taking a full 12-schedule first call from ~3.1 s to ~65 ms (~48×).</li></ul></div></details>
-        <details><summary><span class="contribution-label"><span class="row-name">CVXPY</span> <span class="row-description">— Convex optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>A Python-embedded modeling language for convex optimization, originating in a Stanford research project.</p><ul><li><a href="https://github.com/cvxpy/cvxpy/pull/3344">Huber scale parameter</a>: extended the <code>huber</code> atom with a scale parameter <code>t</code>, adding the perspective-based atom <code>t·huber(x/t, M)</code> so users can jointly optimize over the scale of a robust loss while preserving convexity and DCP compliance.</li><li><a href="https://github.com/cvxpy/cvxpy/pull/3441">Dual feasibility checks</a>: implemented constraint residuals across constraint types to enable post-solve dual feasibility checks.</li></ul></div></details>
-        <details><summary><span class="contribution-label"><span class="row-name">CVXPYlayers</span> <span class="row-description">— Differentiable optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Convex optimization-based layers for deep learning, compatible with PyTorch, JAX, and MLX.</p><ul><li><a href="https://github.com/cvxpy/cvxpylayers/pull/233">Custom solver interface</a>: enabled custom solvers, including generated C code from CVXPYgen, in differentiable layers for PyTorch and JAX. Generated C solvers can enable 3.3× faster solve times than default paths.</li></ul></div></details>
-        <details><summary><span class="contribution-label"><span class="row-name">DCCP</span> <span class="row-description">— Nonconvex optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Disciplined Convex-Concave Programming, a convex heuristic for nonconvex problems.</p><ul><li><a href="https://github.com/cvxgrp/dccp/pull/118">DPP compatibility</a>: parametrized the linearization so each iteration updates parameters instead of rebuilding the problem, resulting in 30% speedups.</li></ul></div></details>
-        <details><summary><span class="contribution-label"><span class="row-name">Mirage</span> <span class="row-description">— Megakernel compiler</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Contributing to <a href="https://github.com/mirage-project/mirage">Mirage Persistent Kernel</a>, a megakernel compiler for models being developed by the CMU Catalyst Lab. Work in progress.</p></div></details>
-      </div>
-    </section>
-
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="section-heading"><span>03 / THINGS I'VE BUILT</span><h2 id="projects-title">Projects</h2></div>
       <div class="project-grid">
@@ -70,6 +59,17 @@ permalink: /
         <a class="project" href="https://github.com/WilliamZhang20/protocol-emulator"><span class="project-link">github ↗</span><span class="project-name">Protocol Emulator</span><span class="project-description">An SRAM-programmed protocol engine chip for Tiny Tapeout.</span></a>
         <a class="project" href="https://github.com/WilliamZhang20/cvx-trader"><span class="project-link">github ↗</span><span class="project-name">Algorithmic Trader</span><span class="project-description">A stock and options paper-trading system built around optimization with CVXPY.</span></a>
         <a class="project" href="https://github.com/WilliamZhang20/leetcode-clusters"><span class="project-link">github ↗</span><span class="project-name">LeetCode Clusters</span><span class="project-description">An interactive map of problems grouped by shared topic tags.</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="contributions" aria-labelledby="contributions-title">
+      <div class="section-heading"><span>02 / COLLABORATION</span><h2 id="contributions-title">Open source</h2><p>Contributions to projects I care about. Select a row to see the details.</p></div>
+      <div class="rows contributions">
+        <details><summary><span class="contribution-label"><span class="row-name">NVIDIA / tilus</span> <span class="row-description">— GPU kernels &amp; compilation</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Tilus is an NVIDIA GPU domain-specific language providing explicit low-level control and hardware abstraction.</p><ul><li><a href="https://github.com/NVIDIA/tilus/pull/159">Hopper matmul examples</a>: wrote a progression of Hopper GEMM kernels reaching ~108% of cuBLAS throughput on an H100 (FP16, 8192³).</li><li><a href="https://github.com/NVIDIA/tilus/pull/163">Faster compilation</a>: cut autotuning re-run latency via dependency-aware specialization keys and compiler fingerprinting, taking a full 12-schedule first call from ~3.1 s to ~65 ms (~48×).</li></ul></div></details>
+        <details><summary><span class="contribution-label"><span class="row-name">CVXPY</span> <span class="row-description">— Convex optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>A Python-embedded modeling language for convex optimization, originating in a Stanford research project.</p><ul><li><a href="https://github.com/cvxpy/cvxpy/pull/3344">Huber scale parameter</a>: extended the <code>huber</code> atom with a scale parameter <code>t</code>, adding the perspective-based atom <code>t·huber(x/t, M)</code> so users can jointly optimize over the scale of a robust loss while preserving convexity and DCP compliance.</li><li><a href="https://github.com/cvxpy/cvxpy/pull/3441">Dual feasibility checks</a>: implemented constraint residuals across constraint types to enable post-solve dual feasibility checks.</li></ul></div></details>
+        <details><summary><span class="contribution-label"><span class="row-name">CVXPYlayers</span> <span class="row-description">— Differentiable optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Convex optimization-based layers for deep learning, compatible with PyTorch, JAX, and MLX.</p><ul><li><a href="https://github.com/cvxpy/cvxpylayers/pull/233">Custom solver interface</a>: enabled custom solvers, including generated C code from CVXPYgen, in differentiable layers for PyTorch and JAX. Generated C solvers can enable 3.3× faster solve times than default paths.</li></ul></div></details>
+        <details><summary><span class="contribution-label"><span class="row-name">DCCP</span> <span class="row-description">— Nonconvex optimization</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Disciplined Convex-Concave Programming, a convex heuristic for nonconvex problems.</p><ul><li><a href="https://github.com/cvxgrp/dccp/pull/118">DPP compatibility</a>: parametrized the linearization so each iteration updates parameters instead of rebuilding the problem, resulting in 30% speedups.</li></ul></div></details>
+        <details><summary><span class="contribution-label"><span class="row-name">Mirage</span> <span class="row-description">— Megakernel compiler</span></span><span class="toggle" aria-hidden="true"></span></summary><div class="details-content"><p>Contributing to <a href="https://github.com/mirage-project/mirage">Mirage Persistent Kernel</a>, a megakernel compiler for models being developed by the CMU Catalyst Lab. Work in progress.</p></div></details>
       </div>
     </section>
 
