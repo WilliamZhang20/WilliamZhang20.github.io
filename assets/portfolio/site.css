@@ -34,6 +34,6 @@ body{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;l
 .row-meta,.project-link{font-size:14px}
 body{font-size:15px}.bio{font-size:16px}.links{font-size:15px}
 .shell>footer{margin-top:40px}
-.experience .row-name,.education .row-name,.project-name{position:relative;display:block;padding-left:28px}
+.experience .row-name{position:relative;display:block;padding-left:28px}
 .experience .brand img{position:absolute;left:0;top:50%;transform:translateY(-50%)}
 .section-heading h2,.row-name,.project-name,.row-description,.project-description,.details-content,.section-heading p,.row-meta,.project-link{font-size:16px}
