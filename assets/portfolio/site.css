@@ -21,8 +21,8 @@ body{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:14px;l
 /* Share the same date/link, name, and description columns across sections. */
 @media(min-width:601px){
   .shell{max-width:1060px}
-  .experience .row,.education .row,.project{grid-template-columns:145px 240px minmax(0,1fr);gap:24px;align-items:center}
-  .experience .brand{position:relative}
+  .experience .row,.education .row,.project{grid-template-columns:145px 240px minmax(0,1fr);gap:24px;align-items:baseline}
+  .experience .brand{position:relative;display:block}
   .experience .brand img{position:absolute;left:-28px;top:50%;transform:translateY(-50%)}
 }
 @media(max-width:600px){
