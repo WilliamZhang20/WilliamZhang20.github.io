@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | William Zhang</title>
+  <meta name="description" content="{{ page.description | default: site.title | escape }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/portfolio/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/portfolio/site.css' | relative_url }}">
+  <script defer src="{{ '/assets/portfolio/theme.js' | relative_url }}"></script>
+  {% if page.math %}<script>window.MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>{% endif %}
+</head>
+<body><main class="shell article-shell"><div class="topline"><a class="back" href="{{ '/' | relative_url }}">← William Zhang</a><button class="theme-toggle" type="button" aria-label="Switch color theme">[light]</button></div><article class="article"><header><p class="article-date">{{ page.date | date: '%B %d, %Y' }}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="article-description">{{ page.description }}</p>{% endif %}</header>{{ content }}</article><footer><span>William Zhang <span class="accent">✳</span></span><a href="{{ '/' | relative_url }}">Home ↑</a></footer></main></body>
+</html>

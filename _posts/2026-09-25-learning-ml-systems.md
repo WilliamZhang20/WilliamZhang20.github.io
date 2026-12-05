@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: How I Would Learn ML Systems If I Could Start Over
 date: 2026-09-04 00:01:00
 description: An introspection and self-organization of my knowledge in my career area

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: true
 title: Reverse Engineering a Star Battle ASIC
 date: 2026-09-04 00:01:00
 description: Reverse engineering a Star Battle ASIC from its GDS layout.
