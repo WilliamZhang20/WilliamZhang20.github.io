@@ -19,4 +19,4 @@ Posts are unpublished by default in `_config.yml`. To publish a finished post, s
 
 ## Icon credits
 
-The NVIDIA, Ford, Trend Micro and GitHub SVGs are from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). The Cerebras SVG is from [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT). Brand names and marks belong to their respective owners.
+The NVIDIA, Ford, Trend Micro and GitHub SVGs are from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). The Cerebras SVG is from [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT). The Together AI mark is from its [official brand assets](https://www.together.ai/brand). Brand names and marks belong to their respective owners.
